@@ -1,0 +1,45 @@
+/* HERO FULL SCREEN FIX */
+.hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background: url("images/image.png") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+/* DARK OVERLAY */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+/* CONTENT ABOVE OVERLAY */
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* IMAGE INSIDE HERO */
+.hero-img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* MENU IMAGES */
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* ICON HOVER */
+.col-md-4 div a i {
+    transition: 0.3s ease;
+}
+
+.col-md-4 div a i:hover {
+    color: #ffc107 !important;
+}
